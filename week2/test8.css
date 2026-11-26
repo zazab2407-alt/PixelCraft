@@ -1,7 +1,0 @@
-@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
-p{
-    font-size: 30px;
-    font-weight: 400; /*100-900 400->italic  900->border  700>bold default is 400->normal*/
-    font-style: normal;  /*normal is default*/
-    font-family: "Shantell Sans", cursive;
-}

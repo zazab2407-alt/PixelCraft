@@ -1,9 +1,0 @@
-img{
-    width:200px;
-    height:200px;
-    transition: transform 3s;
-}
-img:hover{
-    /* transform: scale(1.5,1.5); */
-    transform: rotate(360deg);
-}
