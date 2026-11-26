@@ -1,0 +1,16 @@
+.test{
+    width:200px;
+    height:300px;
+    background-color: #09c;
+    /* transition: 2s;
+    transition-delay: 0.2s;
+    transition-timing-function: ease-in-out; */
+    transition: 3s 0.2s ease-in-out width,3s 0.5s height ease-in    ;
+}
+.test:hover{
+    cursor: pointer;
+    background-color: tomato;
+    width:100%;
+    height:100vh;
+    
+}

@@ -1,0 +1,21 @@
+.test{
+    width:700px;
+    height:400px;
+    border:solid red 5px;
+    color:white;
+    background-image: url(/images/Salah.jpg);
+    background-size:cover; /*the best*/
+    
+}
+.test2{    width:700px;
+    height:400px;
+    border:solid red 5px;
+    color:white;
+    background-image: url(/images/images.jfif),url(/images/CR7.jpeg);
+    background-repeat:no-repeat ,repeat;
+    /* background-size: 100% 100%; */
+    background-position: center;   
+    background-color: aqua;
+    background-size: 50% 50%;
+    background-position: top left ,right bottom;
+}

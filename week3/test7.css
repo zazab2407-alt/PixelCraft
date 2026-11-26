@@ -1,0 +1,16 @@
+.test{
+    width:200px;
+    height:200px;
+    background-color: #09c;
+    margin:50px;
+    transition: transform 3s;
+    transform-origin: bottom right;  /*default is center*/
+    transition-timing-function: ease; /*default is */
+}
+.test:hover{
+    /* transform:rotate(60deg) scale(1.1,1.1) skew(45deg) translate(100px ,200px); */
+    /* transform: translatey(100px); */
+        /* transform: translate(100px ,900px); */
+        transform: rotate(360deg);
+
+}

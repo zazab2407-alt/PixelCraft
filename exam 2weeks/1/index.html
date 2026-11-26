@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="first-part">
+        <div class="Photo-hero">
+            <img src="/images/restaurant2.png" alt="Back ground">
+        </div>
+        <a href="https://www.facebook.com">Follow us on facebook</a>
+    </div>
+    <hr>
+    <div class="about">
+        <p>Fresh food,warm service and a place you will want to come back to. we cook every  meal the moment you order it</p>
+        <br>
+        <p>come with your family and friends and enjoy the best meals in town</p>
+    </div>
+    <br><hr>
+    <div class="menu">
+        <h2><span id="our">Our</span> Menu</h2>
+        <div class="card">
+            <img src="images/meal1.jpg" alt="meal 1">
+            <h3>Roasted chicken</h3>
+            <p>Price : 100$</p>
+        </div>
+        <div class="card">
+            <img src="images/meal2.jpg" alt="meal 1">
+            <h3>Roasted chicken</h3>
+            <p>Price : 100$</p>
+        </div>
+        <div class="card">
+            <img src="images/meal3.jpg" alt="meal 1">
+            <h3>Roasted chicken</h3>
+            <p>Price : 100$</p>
+        </div>
+        <div class="card">
+            <img src="images/meal4.jpg" alt="meal 1">
+            <h3>Roasted chicken</h3>
+            <p>Price : 100$</p>
+        </div>
+        <div class="fix-button"></div>
+
+    </div>
+    <br>
+    <div class="info">
+    <div class="boxes">
+        <div class="box">
+            <h2>Features</h2>
+            <ul>
+                <li>Food
+                    <ul>
+                        <li>fresh ingredients</li>
+                        <li>fast delivery</li>
+                    </ul>
+                </li>
+                <li>services
+                    <ul>
+                        <li>friendly staff</li>
+                        <li>clean place</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div class="box">
+            <h2>How to order?</h2>
+            <ol>
+                <li>choose the meal</li>
+                <li>fill the booking form</li>
+                <li>press send</li>
+            </ol>
+        </div>
+        <div class="fix-button"></div>
+    </div>
+</div>
+<br>
+<div class="tables">
+    <h2>Working hours</h2>
+    <table border="1">
+        <tr>
+            <th >Day</th>
+            <th>From</th>
+            <th>to</th>
+        </tr>
+        <tr>
+           <td> Satturday-thurusday</td>
+           <td>12:00</td>
+           <td>12:00</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>2:00</td>
+            <td>12:00</td>
+        </tr>
+        <tr>
+            <td colspan="3">Call us to book a table</td>
+        </tr>
+    </table>
+</div>
+<div class="booking">
+        <h2>Booking</h2>
+        <form method="post">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" minlength="3" maxlength="30">
+            <br>
+
+            <label for="guests">Guests</label>
+            <input type="number" id="guests" name="guests" min="1" max="20" placeholder="Guests">
+            <br>
+
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date">
+            <br>
+
+            <label for="type">Meal type</label>
+            <select id="type" name="type">
+                <option value="breakfast">Breakfast</option>
+                <option value="lunch">Lunch</option>
+                <option value="dinner">Dinner</option>
+            </select>
+            <br>
+
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" rows="4" cols="30" placeholder="Any notes?"></textarea>
+            <br>
+
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        <p>All rights reserved</p>
+    </div>
+
+</body>
+</html>

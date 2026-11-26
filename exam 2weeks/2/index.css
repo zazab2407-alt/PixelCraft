@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    color: #222;
+}
+
+/* القائمة */
+.nav {
+    text-align: center;
+    padding: 18px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.nav a {
+    color: #444;
+    text-decoration: none;
+    margin: 0 14px;
+    font-size: 16px;
+}
+
+/* الهيرو */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background-color: #f8fafc;
+}
+
+.hello {
+    color: #0f766e;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.job {
+    color: #666;
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+/* الأزرار */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn1 {
+    background-color: #0f766e;
+    color: white;
+    border: 2px solid #0f766e;
+}
+
+.btn2 {
+    background-color: white;
+    color: #0f766e;
+    border: 2px solid #0f766e;
+}
+
+/* الأقسام */
+.section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.gray {
+    background-color: #f3f4f6;
+}
+
+.section h2 {
+    font-size: 32px;
+}
+
+.line {
+    width: 60px;
+    height: 3px;
+    background-color: #0f766e;
+    margin: 12px auto 30px auto;
+}
+
+.text {
+    width: 600px;
+    max-width: 90%;
+    margin: 0 auto 12px auto;
+    line-height: 1.7;
+    color: #444;
+    font-size: 17px;
+}
+
+.text a {
+    color: #0f766e;
+}
+
+/* الكروت (المهارات والمشاريع) */
+.container {
+    width: 990px;
+    margin: 0 auto;
+}
+
+.box {
+    width: 268px;
+    float: left;
+    margin: 10px;
+    padding: 20px;
+    text-align: left;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.skill {
+    height: 215px;
+}
+
+.project {
+    height: 185px;
+}
+
+.box h3 {
+    color: #0f766e;
+    margin-bottom: 10px;
+}
+
+.box p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.box ul {
+    padding-left: 20px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.tag {
+    display: inline-block;
+    padding: 4px 12px;
+    background-color: #ccfbf1;
+    color: #0f766e;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+/* الفوتر */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: #ddd;
+}

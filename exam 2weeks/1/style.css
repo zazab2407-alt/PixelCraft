@@ -1,0 +1,155 @@
+/* *{
+    margin: 0;
+    padding:0;
+} */
+body {
+  background-color: #1a1210;
+  color: #f3e6d3;
+}
+.first-part {
+  background-color: white;
+  text-align: center;
+  padding: 20px;
+}
+.first-part .Photo-hero img {
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+.first-part a {
+  color: rgb(69, 69, 26);
+}
+hr {
+  border-color: yellowgreen;
+}
+.about {
+  padding: 50px;
+}
+.about p {
+  padding: 10px;
+  text-align: center;
+  color: #f3e6d3;
+  font-style: italic;
+  font-weight: 800;
+}
+
+.menu {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #2b1d17;
+  margin: 0 auto;
+  width: 1008px;
+}
+.card {
+  float: left;
+  width: 200px;
+  margin: 12px;
+  padding: 12px;
+  border: 2px solid #d4a64a;
+  border-radius: 12px;
+  background-color: #1a1210;
+}
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.card h3 {
+  color: #d4a64a;
+  margin-bottom: 5px;
+}
+.fix-button {
+  clear: both;
+}
+.info {
+  padding: 40px 20px;
+}
+.boxes {
+  width: 736px;
+  margin: 0 auto;
+}
+.box {
+  width: 300px;
+  float: left;
+  margin: 12px;
+  padding: 20px;
+  text-align: left;
+  background-color: #2b1d17;
+  border-left: 4px solid #d4a64a;
+  border-radius: 8px;
+}
+.box h2 {
+  font-size: 24px;
+  color: #d4a64a;
+  margin-bottom: 10px;
+}
+.box ul,
+.box ol {
+  padding-left: 25px;
+}
+.tables {
+  padding: 40px 20px;
+  background-color: #58372a;
+  text-align: center;
+}
+.tables table {
+  margin: 0 auto;
+  border-color: #d4a64a;
+  width: 600px;
+  height: 200px;
+  margin: auto;
+}
+.tables th {
+  background-color: #d4a64a;
+  color: black;
+  padding: 10px;
+}
+.tables td {
+  padding: 10px;
+}
+
+.booking {
+  width: 450px;
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.booking label {
+  display: inline-block;
+  width: 110px;
+  text-align: left;
+  margin: 8px;
+}
+
+.booking input,
+.booking select,
+.booking textarea {
+  width: 220px;
+  padding: 8px;
+  border: 1px solid #d4a64a;
+  border-radius: 6px;
+  background-color: #f3e6d3;
+}
+
+.booking button {
+  width: 150px;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #d4a64a;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+/* الفوتر */
+.footer {
+  background-color: black;
+  color: #d4a64a;
+  text-align: center;
+  padding: 10px;
+  border-top: 3px solid #d4a64a;
+}
